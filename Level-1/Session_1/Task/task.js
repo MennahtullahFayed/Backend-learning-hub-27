@@ -51,6 +51,9 @@ let orderTotal = "85"
 let orderWithTip = Number(orderTotal) + 15
 orderWithTip+=Number(true)
 
+
+console.log("Order with extra tip: ",orderWithTip)
+
 // ==========================================
 // 4️⃣ Basic Operators
 // ==========================================

@@ -152,7 +152,7 @@ for (let i = 0; i < stops.length; i++){
 // We will see two formats of functions starting with ordinary function going to arrow function
 function calculateTotal(price,tips){
   
-  return price+tip
+  return price+tips
 }
 
 

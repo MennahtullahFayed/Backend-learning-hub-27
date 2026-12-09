@@ -296,3 +296,15 @@ function toPublicProduct(product: Product): PublicProduct {
 const publicProd = toPublicProduct(product);
 console.log("Public:", publicProd);
 // console.log(publicProd.costPrice);
+
+
+
+
+/*
+searched for the ... operator which I used in step 7
+
+in the part of searching for the product using the id 
+we didn't have the function to updaye it but I created it from the start
+but I feel that if we have an array of products 
+that would be better to the search function
+*/
